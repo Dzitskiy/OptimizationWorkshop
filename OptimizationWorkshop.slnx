@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/ImageProcessor/ImageProcessor.csproj" />
+  <Project Path="src/MemoryLeakDemo/MemoryLeakDemo.csproj" />
+  <Project Path="src/ProfilingDemo/ProfilingDemo.csproj" />
+  <Project Path="src/SimdDemo/SimdDemo.csproj" />
+  <Project Path="src/WinDbgDemo/WinDbgDemo.csproj" />
+</Solution>
